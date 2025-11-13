@@ -1,0 +1,39 @@
+/* .wrapper { */
+    /* background-color: rgb(80, 80, 80); */
+    /* display: flex; */
+    /* gap: 50px; */
+/* } */
+
+.clac {
+    background-color: aquamarine;
+    /* text-align: center; */
+}
+
+.display {
+    background-color: beige;
+    height: 20px;
+    width: 78px;                   ;
+}
+.table {
+    background-color: gray;
+    text-align: center;
+}
+
+#on {
+    background-color: rgb(240, 127, 127);
+}
+
+.operator {
+    background-color: rgb(241, 214, 14);
+    border-radius: 5px;
+}
+
+.equal {
+    background-color: rgb(16, 175, 16);
+    border-radius: 5px;
+}
+
+.number {
+    background-color: blanchedalmond;
+    border-radius: 5px;
+}
