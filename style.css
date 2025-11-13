@@ -1,12 +1,6 @@
-/* .wrapper { */
-    /* background-color: rgb(80, 80, 80); */
-    /* display: flex; */
-    /* gap: 50px; */
-/* } */
-
 .clac {
     background-color: aquamarine;
-    /* text-align: center; */
+    
 }
 
 .display {
@@ -24,7 +18,7 @@
 }
 
 .operator {
-    background-color: rgb(241, 214, 14);
+    background-color: rgb(250, 223, 22);
     border-radius: 5px;
 }
 
